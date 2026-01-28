@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dịch vụ thuê bạn trai</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #ff6b81;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        h2 {
+            color: #ff6b81;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            width: 120px;
+            border-radius: 50%;
+        }
+        .list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap: 20px;
+        }
+        .booking {
+            max-width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background-color: #ff6b81;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #ff4757;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DỊCH VỤ THUÊ BẠN TRAI</h1>
+    <p>Lịch sự– Vui Vẻ – An toàn  </p>
+</header>
+
+<div class="container">
+
+    <!-- GIÁM ĐỐC -->
+    <h2>Giám Đốc</h2>
+    <div class="card" style="max-width:300px">
+        <img src="https://i.insider.com/651ac5eaec74fc00190706a4?width=800&format=jpeg&auto=webp">
+        <h3>Huỳnh Đặng Duy Anh</h3>
+        <p>Chức vụ: Giám đốc điều hành</p>
+        <p>Liên hệ: 113</p>
+        <p>Email: camonvidaden@gmail.com</p>
+    </div>
+
+    <!-- DANH SÁCH BẠN TRAI -->
+    <h2>Danh Sách Bạn Trai</h2>
+    <div class="list">
+        <div class="card">
+            <img src="https://www.anhnghethuatdulich.com/wp-content/uploads/2025/09/ve-meme-don-gian.jpg">
+            <h3>Nguyễn Văn Kiệt</h3>
+            <p>17 tuổi – 5k/h</p>
+              <p>Đặc điểm: Hay để thằng em chiếm quyền</p>
+        </div>
+        <div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREqANMncQfYIZ-mlfbNaQbue1bBxqBnzRkyA&s">
+            <h3>Nguyễn Minh Vương</h3>
+            <p>17 tuổi - 36k/h </p>
+            <p>Đặc điểm: Vô Tâm </p>
+        </div>
+<div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8svNSTn--CW3YSuvcOIj0U-dTLVvW8GLZGg&s">
+            <h3>Trương Minh Nhựt</h3>
+            <p>17 tuổi – 67k/h</p>
+            <p>Đặc điểm: Bụng squishy</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxprgbOvm0tkYyyufytNJpw0o11Q8TFGUNzA&s">
+            <h3>Giảng Thành Huy</h3>
+            <p>17 tuổi – 128k/h</p>
+            <p>Đặc điểm: Hèn</p>
+        </div>
+        <div class="card">
+            <img src="https://gacbepbamien.com/wp-content/uploads/2026/01/messi-meme-6.jpg">
+            <h3>Phan Trí Tài</h3>
+            <p>17 tuổi – ?/K</p>
+            <p>Nghỉ việc do có ghệ</p>
+        </div>
+    </div>
+
+    <!-- ĐẶT LỊCH -->
+    <h2>Đặt Lịch Thuê Bạn Trai</h2>
+    <div class="booking">
+        <input type="text" id="name" placeholder="Tên khách hàng">
+        <select id="boyfriend">
+            <option value="">-- Chọn bạn trai --</option>
+            <option>Nguyễn Văn Kiệt</option>
+            <option>Nguyễn Minh Vương</option>
+            <option>Trương Minh Nhựt</option>
+            <option>Giảng Thành Huy</option>
+            <option>Phan Trí Tài</option>
+        </select>
+        <input type="date" id="date">
+        <input type="time" id="time">
+        <button onclick="datLich()">Đặt lịch</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Dịch vụ thuê bạn trai | Quản lý bởi Giám đốc Huỳnh Đặng Duy Anh</p>
+</footer>
+
+<script>
+function datLich() {
+    let name = document.getElementById("name").value;
+    let bf = document.getElementById("boyfriend").value;
+    let date = document.getElementById("date").value;
+    let time = document.getElementById("time").value;
+
+    if (!name || !bf || !date || !time) {
+        alert("Vui lòng nhập đầy đủ thông tin!");
+        return;
+    }
+
+    alert(
+        "ĐẶT LỊCH THÀNH CÔNG!\n\n" +
+        "Khách hàng: " + name +
+        "\nBạn trai: " + bf +
+        "\nNgày: " + date +
+        "\nGiờ: " + time
+    );
+}
+</script>
+
+</body>
+</html>
